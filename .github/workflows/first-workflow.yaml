@@ -1,0 +1,16 @@
+#workflow name
+name: First Workflow
+
+#event that triggers the workflow
+on: [push]
+
+#collection of jobs to be run
+jobs:
+  #job1
+  job1:
+    #runner environment
+    runs-on: ubuntu-latest
+    #steps to be executed in the job
+    steps:
+      - name: my first step
+        run: echo "Hello, World!"
