@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GitHub Action Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    .version {
+      font-size: 1.5em;
+      color: #007acc;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to GitHub Action Demo 🚀</h1>
+  <p>This is a demo project to test CI/CD pipelines.</p>
+  
+  <!-- Version variable -->
+  <p class="version">Current Version: <span id="version">v1</span></p>
+
+  <script>
+    // You can change this variable to v2, v3, etc.
+    const version = "v1";  
+    document.getElementById("version").textContent = version;
+  </script>
+</body>
+</html>
