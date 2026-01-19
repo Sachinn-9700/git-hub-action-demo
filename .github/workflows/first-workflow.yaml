@@ -14,3 +14,8 @@ jobs:
     steps:
       - name: my first step
         run: echo "Hello, World!"
+  job2:
+    runs-on: ubuntu-latest
+    steps:
+      - name: my second step
+        run: echo "This is my second job!"
